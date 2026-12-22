@@ -80,10 +80,7 @@ AI 학습 데이터 플랫폼의 PHP 화면을 Next.js로 다시 구현하고 �
 
 ## 주로 쓰는 기술
 
-<img height="16" alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
-<img height="16" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-<img height="16" alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-<img height="16" alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-0D84F3?style=flat-square&logo=swift&logoColor=white">
+<p><img height="16" alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"> <img height="16" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img height="16" alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img height="16" alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-0D84F3?style=flat-square&logo=swift&logoColor=white"></p>
 
 <details>
 <summary>개발 도구와 테스트 환경</summary>
