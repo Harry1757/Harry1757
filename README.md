@@ -1,83 +1,99 @@
-# 안녕하세요, 프론트엔드 개발자 황순환입니다 👋
+[![Harry1757 · Frontend Developer — 창가의 작업실](assets/studio.svg)](https://harry1757.vercel.app)
 
-**복잡한 기능을, 쉽게 쓰는 화면으로 만듭니다.**
+<p align="center">
+  <a href="https://harry1757.vercel.app"><strong>포트폴리오</strong></a>　·　<a href="https://harry1757.vercel.app/resume.pdf"><strong>이력서 PDF</strong></a>　·　<a href="mailto:hsw9724@gmail.com"><strong>메일 보내기</strong></a>
+</p>
 
-React · Next.js · TypeScript를 중심으로 제품을 개발하는 **6년차 프론트엔드 개발자**입니다. (2021.03 첫 입사)
-React 편집 도구와 공통 UI를 설계하고, Next.js(Pages Router · SSR/SSG) 웹 서비스를 개발·운영했습니다.
-웹뿐 아니라 iOS·LG TV 앱을 개발하고 출시한 경험도 있습니다.
+### 안녕하세요, 황순환입니다.
 
-**[포트폴리오](https://harry1757.vercel.app)** · **[이력서 PDF](https://harry1757.vercel.app/resume.pdf)** · **[메일 보내기](mailto:hsw9724@gmail.com)**
+React와 TypeScript를 주로 쓰는 **6년 차 프론트엔드 개발자**입니다. 지금은 광고 담당자가 직접 페이지를 만들고 발행하는 **BAROS 편집기**를 개발합니다.
 
-## 주로 이런 일을 합니다
+코드 리뷰를 기다리다 **Agent Messenger**를, 같은 화면을 여러 번 검수하다 **Final Review**를 만들었습니다.
 
-- **복잡한 편집 흐름 설계** — 이미지 조작, 실행 취소, 자동 저장과 충돌·실패 처리를 연결합니다.
-- **공통 UI와 개발 기준 정리** — 컴포넌트·타입·스타일을 공통화하고 여러 앱에 적용합니다.
-- **실제 사용 흐름 검증** — 단위 테스트, 브라우저 테스트, 팀원의 실제 제작 과정으로 결과를 확인합니다.
+## 직접 만든 도구와 앱
 
-## 경력
+<img align="middle" width="28" height="28" src="assets/messenger.svg" alt="">  **[Agent Messenger](https://github.com/Harry1757/agent-messenger-public)** · [자세히](https://harry1757.vercel.app/#personal-project-0)<br>
+팀에서 코드 리뷰에 씁니다. 동료의 에이전트가 공유 폴더에서 아직 저장소에 올리지 않은 코드까지 확인합니다.
 
-| 회사 | 기간 | 주요 경험 |
-| --- | --- | --- |
-| **바로인터랙티브** | 2026.08–현재 | BAROS 2.0 랜딩 에디터 골격부터 개발·사내 도입 · 공통 UI 패키지 설계·3개 앱 적용 |
-| **Clesson** | 2022.05–2026.02 | Web3 음악·리워드 서비스 · 지갑·입출금·토큰 결제 · Tracks iOS·webOS와 SignAil iOS 단독 개발·출시 |
-| **테스트웍스** | 2021.03–2022.05 | AI 학습 데이터 플랫폼 Aiworks · PHP 화면의 Next.js 재구현·공통 모듈 개발 |
+<img align="middle" width="28" height="28" src="assets/review.svg" alt="">  **[Final Review](https://github.com/Harry1757/final-review)** · [자세히](https://harry1757.vercel.app/#personal-project-5)<br>
+PC·모바일 화면을 검수하고 수정 전후를 비교하는 Codex·Claude Code 플러그인입니다.
 
-### 최근 작업: BAROS 2.0 · Landing Studio
+<img align="middle" width="28" height="28" src="assets/ledger.svg" alt="">  **[우리 가계부](https://github.com/Harry1757/our-ledger-public)** · [웹 체험](https://our-ledger-web.vercel.app/) · [자세히](https://harry1757.vercel.app/#personal-project-4)<br>
+아이폰 결제 알림을 받아 함께 쓴 생활비만 정산합니다. iOS는 TestFlight 베타입니다.
 
-편집기 앱을 골격부터 만들어 **3개월 만에 사내 랜딩 제작에 도입**했습니다. 랜딩 블록 24종, 업종별·팀 템플릿, 여러 페이지 사이트 발행과 상담 신청서를 구현했습니다.
+<img align="middle" width="28" height="28" src="assets/rice.svg" alt="">  **[뭐해먹지? 뚝딱!](https://apps.apple.com/app/id6769651796)** · [자세히](https://harry1757.vercel.app/#personal-project-3)<br>
+냉장고 사진을 보고 요리를 추천합니다. iOS 앱과 서버를 개발해 출시했습니다.
 
-- 드래그 중에는 CSS 변수와 미리보기만 갱신하고, 손을 떼면 문서에 한 번 반영합니다. 동일한 포인터 이동 60회를 전후 코드에 재생해 **편집 문서 갱신 함수 호출 116회 → 1회**를 확인했습니다.
-- 서버 초안·편집 잠금·자동 저장을 연결하고, 버전(ETag) 충돌이나 저장 실패 시 편집 내용을 보존합니다.
-- **Vitest 29개는 CI**, **Playwright 검증 스크립트 70여 개는 로컬**에서 실행해 조작·저장·복구 흐름을 확인합니다.
+<img align="middle" width="28" height="28" src="assets/town.svg" alt="">  **[AgentTown](https://github.com/Harry1757/agenttown)** · [자세히](https://harry1757.vercel.app/#personal-project-1)<br>
+여러 AI 코딩 작업을 도트 캐릭터로 보여 줍니다. 내 답변을 기다리는 캐릭터는 라운지에 모입니다.
 
-BAROS는 사내 비공개 제품으로, 화면과 소스 대신 [포트폴리오에 설계 판단과 검증 방법](https://harry1757.vercel.app/#career-company-0)을 정리했습니다.
+<img align="middle" width="28" height="28" src="assets/shade.svg" alt="">  **[WindowShade](https://github.com/Harry1757/windowshade)** · [자세히](https://harry1757.vercel.app/#personal-project-2)<br>
+창을 따라 움직이는 Mac용 가리개입니다. 얼굴과 손동작 감지는 실험 기능입니다.
 
-### 함께 만든 서비스
+## 회사에서 만든 제품
 
-| 서비스 | 제가 맡은 부분 | 당시 공식 자료 |
-| --- | --- | --- |
-| **Haio** | Solana·EVM 지갑 연결 · 체인별 입출금·LI.FI 브리지 · 에어드랍 시즌 1·2·토큰 프리세일 | [서비스 소개](https://medium.com/haio-music/introducing-channel-creation-playlist-curation-on-haio-4487c09c9546) |
-| **Tracks** | 웹 지갑 공동 개발 · iOS·LG TV 앱 단독 개발·출시 · 청취·광고 보상 | [iOS 소개](https://m.blog.naver.com/PostView.naver?blogId=labelfoundation&logNo=223148538280) · [webOS 소개](https://m.blog.naver.com/PostView.naver?blogId=labelfoundation&logNo=223333614038) |
-| **Lumu · 운영 도구** | 럭키 드로우 관리 · 포인트 기프트숍·쿠폰함·행운 복권 | — |
-| **Sonic AI** | 웹 공동 개발 · 음악 생성 요청·오디오 조작·발행 UI | [공식 소개](https://m.blog.naver.com/PostView.naver?blogId=labelfoundation&logNo=223656038975) |
-| **SignAil** | iOS 단독 개발 · 음성 녹음·전송·번역 메시지·대화 이력 병합 | [iOS 소개](https://m.blog.naver.com/PostView.naver?blogId=labelfoundation&logNo=223502561485) |
+### 바로인터랙티브 · BAROS
+`2026.08 ~ 현재`
 
-## 직접 만든 도구들
+랜딩페이지 편집기의 프론트엔드를 전담했습니다. **개발을 시작한 지 3개월 만에** 광고 담당자들이 이 편집기로 직접 랜딩페이지를 제작했습니다. 블록 24종과 템플릿을 조합하고 상담 신청서를 붙여 발행할 수 있습니다. 공통 UI 패키지는 3개 앱에 적용했습니다.
 
-- **Agent Messenger** · [공개 소스](https://github.com/Harry1757/agent-messenger-public) · [설명](https://harry1757.vercel.app/#personal-project-0)<br>
-  팀에서 코드 리뷰에 쓰는 메신저. 동료가 공유한 폴더에서 아직 저장소에 올리지 않은 코드까지 확인
+<details>
+<summary><strong>편집 문서 갱신 116회 → 1회</strong></summary>
 
-- **Final Review** · [GitHub](https://github.com/Harry1757/final-review) · [설명](https://harry1757.vercel.app/#personal-project-5)<br>
-  PC·모바일 화면을 검수하고 수정 전후를 비교해 고칠 항목을 고르는 Codex·Claude Code 플러그인
+드래그 중에는 CSS 변수로 미리보기만 갱신하고, 손을 뗄 때 편집 문서에 반영합니다. 같은 포인터 이동 60회를 변경 전후 코드에 재생했을 때 **문서 갱신 함수 호출이 116회에서 1회로 줄었습니다.**
 
-- **우리 가계부** · [GitHub](https://github.com/Harry1757/our-ledger-public) · [웹 체험](https://our-ledger-web.vercel.app/) · [설명](https://harry1757.vercel.app/#personal-project-4)<br>
-  선택한 앱의 결제 알림을 단축어로 받아 금액·가맹점을 확인하고 기록하는 iPhone·PC 가계부. iOS TestFlight 베타
+서버에 초안을 저장하고 편집 잠금과 자동 저장을 연동했습니다. 문서 버전이 충돌하거나 저장에 실패해도 편집 중인 내용을 보존합니다. Vitest 테스트 29개는 지속적 통합(CI) 환경에서, Playwright 검증 스크립트 70여 개는 로컬에서 실행합니다.
 
-- **뭐해먹지? 뚝딱!** · [App Store](https://apps.apple.com/app/id6769651796) · [설명](https://harry1757.vercel.app/#personal-project-3)<br>
-  냉장고 사진의 재료 인식 → 레시피 추천 → 장보기. iOS 앱과 API 서버를 개발해 App Store 출시
+[포트폴리오에서 설계와 검증 과정 보기](https://harry1757.vercel.app/#career-company-0)
 
-- **AgentTown** · [GitHub](https://github.com/Harry1757/agenttown) · [설명](https://harry1757.vercel.app/#personal-project-1)<br>
-  AI 코딩 작업을 도트 캐릭터로 보여 주고 내 답변이 필요할 때 알려 주는 앱
+</details>
 
-- **WindowShade** · [GitHub](https://github.com/Harry1757/windowshade) · [설명](https://harry1757.vercel.app/#personal-project-2)<br>
-  창을 따라 움직이는 Mac용 창 가리개. 얼굴·손동작 감지는 실험 기능
+### Clesson · 음악과 리워드
+`2022.05 ~ 2026.02`
 
-## 주력 기술
+웹 지갑과 입출금, 토큰 결제 기능을 개발했습니다. Tracks를 iOS와 LG TV로 확장하고 SignAil iOS 앱을 설계부터 출시까지 맡았습니다.
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0D84F3?style=flat-square&logo=swift&logoColor=white)
+<details>
+<summary><strong>Haio, Tracks 등 5개 서비스에서 맡은 일</strong></summary>
 
-- **웹** — React · Next.js · TypeScript · JavaScript
-- **공통 UI** — Tailwind CSS · Radix UI
-- **상태·데이터** — TanStack Query · Zustand · Recoil · Redux-Saga
-- **테스트·개발 환경** — Vitest · Playwright · Jest · ESLint · Vite · pnpm workspace
-- **앱** — Swift · SwiftUI · AVFoundation · Combine · webOS/Enact
+- **Haio** · [서비스 소개](https://medium.com/haio-music/introducing-channel-creation-playlist-curation-on-haio-4487c09c9546)<br>
+  Solana·EVM 지갑 연결 · 체인별 입출금·LI.FI 브리지 · 에어드랍 시즌 1·2·토큰 프리세일
 
-## AI와 일하는 방식
+- **Tracks** · [iOS 소개](https://m.blog.naver.com/PostView.naver?blogId=labelfoundation&logNo=223148538280) · [webOS 소개](https://m.blog.naver.com/PostView.naver?blogId=labelfoundation&logNo=223333614038)<br>
+  웹 지갑 공동 개발 · iOS·LG TV 앱 단독 개발·출시 · 청취·광고 보상
 
-Codex·Claude Code를 활용합니다. 작업 전에 요구사항과 완료 기준을 정리하고, 반복 구현을 맡긴 뒤 **코드 리뷰·자동화 테스트·실제 사용**으로 확인합니다.
-에이전트 간 자료 조회와 질문·응답을 연결하는 실험은 Agent Messenger로 이어가고 있습니다.
+- **Lumu · 운영 도구**<br>
+  럭키 드로우 관리 · 포인트 기프트숍·쿠폰함·행운 복권
 
-더 자세한 구현 경험과 검증 근거는 [포트폴리오](https://harry1757.vercel.app)에서 확인할 수 있습니다.
+- **Sonic AI** · [공식 소개](https://m.blog.naver.com/PostView.naver?blogId=labelfoundation&logNo=223656038975)<br>
+  웹 공동 개발 · 음악 생성 요청·오디오 조작·발행 UI
+
+- **SignAil** · [iOS 소개](https://m.blog.naver.com/PostView.naver?blogId=labelfoundation&logNo=223502561485)<br>
+  iOS 단독 개발 · 음성 녹음·전송·번역 메시지·대화 이력 병합
+
+</details>
+
+### 테스트웍스 · Aiworks
+`2021.03 ~ 2022.05`
+
+AI 학습 데이터 플랫폼의 PHP 화면을 Next.js로 다시 구현하고 여러 화면에서 함께 쓰는 모듈을 만들었습니다.
+
+## 주로 쓰는 기술
+
+<img height="16" alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
+<img height="16" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+<img height="16" alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+<img height="16" alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-0D84F3?style=flat-square&logo=swift&logoColor=white">
+
+<details>
+<summary>개발 도구와 테스트 환경</summary>
+
+- **웹** · React, Next.js(Pages Router · SSR/SSG), TypeScript, JavaScript
+- **공통 UI** · Tailwind CSS, Radix UI
+- **상태 관리** · TanStack Query, Zustand, Recoil, Redux-Saga
+- **테스트와 개발 환경** · Vitest, Playwright, Jest, ESLint, Vite, pnpm workspace
+- **앱** · Swift, SwiftUI, AVFoundation, Combine, webOS/Enact
+
+Codex와 Claude Code를 쓸 때는 요구사항과 완료 기준을 먼저 정합니다. 반복 구현을 맡긴 뒤 직접 코드를 검토하고 자동화 테스트와 실제 사용으로 결과를 확인합니다.
+
+</details>
