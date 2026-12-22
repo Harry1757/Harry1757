@@ -44,13 +44,23 @@ BAROS는 사내 비공개 제품으로, 화면과 소스 대신 [포트폴리오
 
 ## 직접 만든 도구들
 
-| 프로젝트 | 한 줄 소개 | 확인하기 |
-| --- | --- | --- |
-| **Agent Messenger** | 동료 컴퓨터의 에이전트에 직접 질문해, 아직 푸시하지 않은 변경까지 바탕으로 PR 영향을 검토하는 팀 메신저. 팀에서 사용 중 | [공개 소스](https://github.com/Harry1757/agent-messenger-public) · [설명](https://harry1757.vercel.app/#personal-project-0) |
-| **우리 가계부** | 선택한 앱의 결제 알림을 단축어로 받아 금액·가맹점을 확인하고 기록하는 iPhone·PC 가계부. iOS TestFlight 베타 | [GitHub](https://github.com/Harry1757/our-ledger-public) · [웹 체험](https://our-ledger-web.vercel.app/) · [설명](https://harry1757.vercel.app/#personal-project-4) |
-| **뭐해먹지? 뚝딱!** | 냉장고 사진의 재료 인식 → 레시피 추천 → 장보기. iOS 앱과 API 서버를 개발해 App Store 출시 | [App Store](https://apps.apple.com/app/id6769651796) · [설명](https://harry1757.vercel.app/#personal-project-3) |
-| **AgentTown** | AI 코딩 세션의 작업·응답 대기를 도트 마을로 표시하고 아케이드 대결을 더한 데스크톱 도구 | [GitHub](https://github.com/Harry1757/agenttown) · [설명](https://harry1757.vercel.app/#personal-project-1) |
-| **WindowShade · 창 가리개** | 창의 필요한 영역만 가리고 창 이동을 따라가는 macOS 앱. 얼굴·손동작 감지는 실험 기능 | [GitHub](https://github.com/Harry1757/windowshade) · [설명](https://harry1757.vercel.app/#personal-project-2) |
+- **Agent Messenger** · [공개 소스](https://github.com/Harry1757/agent-messenger-public) · [설명](https://harry1757.vercel.app/#personal-project-0)<br>
+  팀에서 코드 리뷰에 쓰는 메신저. 동료가 공유한 폴더에서 아직 저장소에 올리지 않은 코드까지 확인
+
+- **Final Review** · [GitHub](https://github.com/Harry1757/final-review) · [설명](https://harry1757.vercel.app/#personal-project-5)<br>
+  PC·모바일 화면을 검수하고 수정 전후를 비교해 고칠 항목을 고르는 Codex·Claude Code 플러그인
+
+- **우리 가계부** · [GitHub](https://github.com/Harry1757/our-ledger-public) · [웹 체험](https://our-ledger-web.vercel.app/) · [설명](https://harry1757.vercel.app/#personal-project-4)<br>
+  선택한 앱의 결제 알림을 단축어로 받아 금액·가맹점을 확인하고 기록하는 iPhone·PC 가계부. iOS TestFlight 베타
+
+- **뭐해먹지? 뚝딱!** · [App Store](https://apps.apple.com/app/id6769651796) · [설명](https://harry1757.vercel.app/#personal-project-3)<br>
+  냉장고 사진의 재료 인식 → 레시피 추천 → 장보기. iOS 앱과 API 서버를 개발해 App Store 출시
+
+- **AgentTown** · [GitHub](https://github.com/Harry1757/agenttown) · [설명](https://harry1757.vercel.app/#personal-project-1)<br>
+  AI 코딩 작업을 도트 캐릭터로 보여 주고 내 답변이 필요할 때 알려 주는 앱
+
+- **WindowShade** · [GitHub](https://github.com/Harry1757/windowshade) · [설명](https://harry1757.vercel.app/#personal-project-2)<br>
+  창을 따라 움직이는 Mac용 창 가리개. 얼굴·손동작 감지는 실험 기능
 
 ## 주력 기술
 
